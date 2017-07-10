@@ -13,3 +13,5 @@
 5. Setup the Bank accounts
 
 6 Setup the GST templates for sales and purchase
+
+7. Setup 'Letter Head' and required 'Print Format's
