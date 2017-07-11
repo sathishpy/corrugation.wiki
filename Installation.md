@@ -6,12 +6,13 @@
 
     $bench --site <site-name> install-app corrugation
 
-3. Import the data
+3. Add required privileges to the user
 
-4. Add required privileges to the user
+4. Setup the Bank accounts
 
-5. Setup the Bank accounts
+5. Setup the GST templates for sales and purchase
 
-6 Setup the GST templates for sales and purchase
+6. Setup 'Letter Head' and required 'Print Format's
 
-7. Setup 'Letter Head' and required 'Print Format's
+7. Import the data
+
