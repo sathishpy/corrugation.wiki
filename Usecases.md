@@ -1,4 +1,4 @@
-###  New Order management
+###  New Box management
 * Register the new box from E->Corrugation->Register New Box by entering relevant information
 * This will create the Box Description for manufacturing. Update the same by following 'Update Description' link
 * If the Box needs new paper, register the new paper using E->Corrugation->Register New Paper
